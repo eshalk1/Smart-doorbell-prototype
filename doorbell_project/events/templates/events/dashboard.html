@@ -1,6 +1,5 @@
 <h2>Doorbell Events</h2>
 <ul>
     {% for event in events %}
-        <li>{{ event.event_type }} — {{ event.timestamp }} (owner: {{ event.owner }})</li>
-    {% endfor %}
+<li>{{ event.event_type }} at {{ event.timestamp|date:"d M Y, H:i"|upper }} (owner: {{ event.owner }})</li>    {% endfor %}
 </ul>
